@@ -1,27 +1,17 @@
 # Virtual Environment
 venv/
-.venv/
 
 # Python cache
 __pycache__/
-*.py[cod]
-*$py.class
-
+*.pyc
 
 # Environment variables
 .env
 
-# IDE files
+# IDE
 .vscode/
 .idea/
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
-
-# Test cache
-.pytest_cache/
-
-# Coverage
-.coverage
-htmlcov/
