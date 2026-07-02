@@ -50,4 +50,15 @@ class BookingResponse(BaseModel):
     class_name: str
     dateTime: datetime
     instructor: str
-    
+
+class BookingCreate(BaseModel):
+    class_id: int
+
+
+class BookingResponse(BaseModel):
+    id: int
+    class_name: str
+    dateTime: datetime
+    instructor: str
+
+    model_config = ConfigDict(from_attributes=True)
