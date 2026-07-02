@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "name": "Alice",
+      "email": "alice@example.com",
+      "password": "Secret123"
+    }
+  ],
+  "classes": [
+    {
+      "name": "Morning Yoga",
+      "dateTime": "2026-07-10T07:30:00",
+      "instructor": "Riya",
+      "availableSlots": 10
+    },
+    {
+      "name": "Evening HIIT",
+      "dateTime": "2026-07-10T18:00:00",
+      "instructor": "Ravi",
+      "availableSlots": 8
+    }
+  ],
+  "booking": {
+    "class_id": 1
+  }
+}

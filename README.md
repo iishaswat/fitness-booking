@@ -122,6 +122,12 @@ The project configuration is stored in `app/config.py`:
 
 The app uses SQLite and creates `fitness.db` automatically when run.
 
+## Sample data
+
+Use the sample payloads in `sample_data.json` to exercise the API manually or with tools like Postman.
+
+`sample_requests.http` contains ready-to-run request examples for VS Code REST Client.
+
 ## Notes
 - Change `SECRET_KEY` before deploying to a production environment.
 - API docs are available automatically at `/docs`.

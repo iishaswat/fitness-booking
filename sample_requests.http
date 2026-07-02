@@ -1,0 +1,36 @@
+### Signup
+POST http://127.0.0.1:8000/signup
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@example.com",
+  "password": "Secret123"
+}
+
+### Login
+POST http://127.0.0.1:8000/login
+Content-Type: application/x-www-form-urlencoded
+
+username=alice@example.com&password=Secret123
+
+### Create a class
+POST http://127.0.0.1:8000/classes
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "name": "Morning Yoga",
+  "dateTime": "2026-07-10T07:30:00",
+  "instructor": "Riya",
+  "availableSlots": 10
+}
+
+### Book a class
+POST http://127.0.0.1:8000/book
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "class_id": 1
+}
